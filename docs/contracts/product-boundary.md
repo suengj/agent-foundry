@@ -163,3 +163,6 @@ Useful evaluation metrics include:
 ## Public repository contract
 
 Public documentation, schemas, examples, and tests must be self-contained and generic. They must not depend on private repositories, private project names, personal filesystem layouts, real credentials, or unpublished operating documents.
+### Project storage onboarding
+
+A consuming project may reference its adopted, version-pinned storage policy and logical binding in its own appropriate private onboarding record. A private operator supplies any physical locator separately; public generated artifacts must not contain private IDs or private policy links. A binding or tool capability grants no permission. Missing approval or unverified identity blocks storage creation. This reference does not add a Foundry runtime integration or change authority ceilings.
